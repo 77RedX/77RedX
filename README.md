@@ -20,9 +20,7 @@
 
 ---
 
-AIML undergraduate at **Birla Institute of Technology, Mesra** (CGPA **8.81**). I work on things that are genuinely hard to benchmark simply — video frame synthesis at measurable PSNR/SSIM targets, audio emotion modelling with continuous valence-arousal prediction, and quantitative portfolio allocation under real constraints. The through-line is building systems that are precise, measurable, and fast.
-
-Currently directing the technical division of BIT Mesra's Aerospace Society — applying computer vision and control theory to autonomous drone hardware.
+AIML undergraduate at **Birla Institute of Technology, Mesra**. I work on things that are genuinely difficult yet interesting.
 
 ---
 
@@ -61,7 +59,7 @@ SSIM    0.9679
 
 ---
 
-### KaiROS — Emotion-Aware Music Engine
+### KaiROS — Emotion-Aware Music Bot
 
 Production Discord bot that reads emotional content from audio and adapts music recommendations in real time. Core model: a 12.0M-parameter CNN-BiLSTM predicting valence and arousal from 140-dimensional Mel + Chroma features. Trained on the DEAM dataset. Recommendation uses Squared Euclidean Distance with probabilistic exploration-exploitation to avoid deterministic loops. FFmpeg-backed voice stream with automatic fault recovery and persistent SQLite embeddings.
 
@@ -74,7 +72,7 @@ Parameters  12.0M
 
 ---
 
-### Algorithmic Portfolio Optimizer — Deep Learning × MPT
+### RiskFrame - Portfolio Optimizer
 
 Full-stack financial engine combining temporal deep learning with Modern Portfolio Theory across 174 S&amp;P 500 assets. Residual Temporal CNN predicting 21-day forward returns from 20 technical indicators over a 63-day lookback window (150 epochs, AdamW, early stopping). Allocation via Sharpe Ratio maximisation — SciPy SLSQP with Ledoit-Wolf covariance shrinkage and a strict 35% per-asset cap. Dockerized with GitHub Actions CI/CD for daily model retraining.
 
@@ -109,16 +107,10 @@ Position cap   35% per asset
 
 | | |
 |:---|:---|
-| LeetCode | Knight · 1886 rating |
-| Codeforces | Pupil · 1314 rating |
+| LeetCode | Knight · 1903 rating |
+| Codeforces | Pupil · 1343 rating |
+| ICPC Asia West Regionalist 2026 |
 | Pantheon 2024 — Capture The Flag | 3rd place |
 | Stanford ML Specialization | Completed — Andrew Ng, Coursera |
 
 ---
-
-## Leadership
-
-**Tech Lead, Aerospace Society — BIT Mesra** *(Aug 2024 – Present)*  
-Managing a 10-person engineering team. Scope covers computer vision pipelines and control theory for transitioning autonomous drone concepts into physical prototypes.
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=77RedX&bg_color=0d1117&color=4A90E2&line=1D4ED8&point=FFFFFF&area=true&area_color=1D4ED8&hide_border=true&custom_title=Contribution+Graph" />
