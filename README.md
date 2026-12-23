@@ -109,7 +109,7 @@ Position cap   35% per asset
 |:---|:---|
 | LeetCode | Knight · 1903 rating |
 | Codeforces | Pupil · 1343 rating |
-| ICPC Asia West Regionalist 2026 |
+| ICPC Asia West Regionalist 2026 | Prelims Rank 132 |
 | Pantheon 2024 — Capture The Flag | 3rd place |
 | Stanford ML Specialization | Completed — Andrew Ng, Coursera |
 
