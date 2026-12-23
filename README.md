@@ -4,7 +4,7 @@
 
 # Akshay Gautam
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1000&color=0F2D5E&center=true&vCenter=true&width=700&lines=AI+%26+Machine+Learning+%7C+Computer+Vision+%7C+Deep+Learning;500%2B+CP+%26+DSA+Problems+Solved;LeetCode+Knight+1886+%7C+Codeforces+Pupil+1314" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1000&color=0F2D5E&center=true&vCenter=true&width=700&lines=AI+%26+Machine+Learning+%7C+Backend+Systems+%7C+Deep+Learning;800%2B+CP+%26+DSA+Problems+Solved;LeetCode+Knight+1908+%7C+Codeforces+Pupil+1343" />
 
 <br/>
 
@@ -20,7 +20,7 @@
 
 ---
 
-AIML undergraduate at **Birla Institute of Technology, Mesra**. I work on things that are genuinely difficult yet interesting.
+Third Year AIML undergraduate at **Birla Institute of Technology, Mesra**. I work on things that are genuinely difficult yet interesting.
 
 ---
 
@@ -107,7 +107,7 @@ Position cap   35% per asset
 
 | | |
 |:---|:---|
-| LeetCode | Knight · 1903 rating |
+| LeetCode | Knight · 1908 rating |
 | Codeforces | Pupil · 1343 rating |
 | ICPC Asia West Regionalist 2026 | Prelims Rank 132 |
 | Pantheon 2024 — Capture The Flag | 3rd place |
